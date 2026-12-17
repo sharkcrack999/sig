@@ -1,98 +1,98 @@
 {
 "latest": {
 "BTCUSDT:5m": {
-"call": "NEUTRAL",
-"p": 0.5354,
-"price": 45142.0,
-"t": 1797497699999,
+"call": "SELL",
+"p": 0.3987,
+"price": 45400.01,
+"t": 1797521399999,
 "rel": 0.515,
 "reln": 361
 },
 "ETHUSDT:5m": {
-"call": "SELL",
-"p": 0.415,
-"price": 1407.09,
-"t": 1797497699999,
-"rel": 0.51,
+"call": "BUY",
+"p": 0.5684,
+"price": 1461.83,
+"t": 1797521399999,
+"rel": 0.512,
 "reln": 402
 },
 "SOLUSDT:5m": {
-"call": "BUY",
-"p": 0.5505,
-"price": 56.35,
-"t": 1797497699999,
+"call": "NEUTRAL",
+"p": 0.4862,
+"price": 57.18,
+"t": 1797521399999,
 "rel": 0.512,
 "reln": 539
 },
 "BNBUSDT:5m": {
 "call": "NEUTRAL",
-"p": 0.5107,
-"price": 434.6,
-"t": 1797497699999,
+"p": 0.5004,
+"price": 438.8,
+"t": 1797521399999,
 "rel": 0.486,
 "reln": 486
 },
 "XRPUSDT:5m": {
 "call": "NEUTRAL",
-"p": 0.4515,
-"price": 0.7567,
-"t": 1797497699999,
+"p": 0.487,
+"price": 0.7678,
+"t": 1797521399999,
 "rel": 0.503,
 "reln": 491
 },
 "DOGEUSDT:5m": {
 "call": "NEUTRAL",
-"p": 0.5375,
-"price": 0.04564,
-"t": 1797497699999,
+"p": 0.5017,
+"price": 0.04655,
+"t": 1797521399999,
 "rel": 0.505,
 "reln": 562
 },
 "ADAUSDT:5m": {
-"call": "SELL",
-"p": 0.391,
-"price": 0.1254,
-"t": 1797497699999,
-"rel": 0.58,
+"call": "NEUTRAL",
+"p": 0.5017,
+"price": 0.1285,
+"t": 1797521399999,
+"rel": 0.578,
 "reln": 569
 },
 "TRXUSDT:5m": {
-"call": "SELL",
-"p": 0.4304,
-"price": 0.2797,
-"t": 1797497699999,
+"call": "STRONG SELL",
+"p": 0.3473,
+"price": 0.2809,
+"t": 1797521399999,
 "rel": 0.624,
 "reln": 657
 },
 "AVAXUSDT:5m": {
 "call": "NEUTRAL",
-"p": 0.5485,
-"price": 5.892,
-"t": 1797497699999,
-"rel": 0.52,
-"reln": 515
+"p": 0.4529,
+"price": 5.958,
+"t": 1797521399999,
+"rel": 0.531,
+"reln": 450
 },
 "LINKUSDT:5m": {
-"call": "NEUTRAL",
-"p": 0.5345,
-"price": 7.42,
-"t": 1797497699999,
+"call": "BUY",
+"p": 0.5543,
+"price": 7.5,
+"t": 1797521399999,
 "rel": 0.543,
 "reln": 348
 },
 "BTCUSDT:30m": {
-"call": "SELL",
-"p": 0.4072,
-"price": 45142.01,
-"t": 1797497999999,
+"call": "NEUTRAL",
+"p": 0.4823,
+"price": 45381.33,
+"t": 1797521399999,
 "rel": 0.459,
 "reln": 434
 },
 "BTCUSDT:1h": {
 "call": "NEUTRAL",
-"p": 0.4739,
-"price": 45139.43,
-"t": 1797497999999,
+"p": 0.4708,
+"price": 45382.14,
+"t": 1797523199999,
 "rel": 0.501,
 "reln": 579
 },
@@ -114,17 +114,17 @@
 },
 "ETHUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.5127,
-"price": 1406.71,
-"t": 1797497999999,
+"p": 0.5153,
+"price": 1461.71,
+"t": 1797521399999,
 "rel": 0.476,
 "reln": 441
 },
 "ETHUSDT:1h": {
-"call": "NEUTRAL",
-"p": 0.4984,
-"price": 1406.64,
-"t": 1797497999999,
+"call": "BUY",
+"p": 0.6064,
+"price": 1460.89,
+"t": 1797523199999,
 "rel": 0.507,
 "reln": 359
 },
@@ -145,18 +145,18 @@
 "reln": 158
 },
 "SOLUSDT:30m": {
-"call": "STRONG BUY",
-"p": 0.6964,
-"price": 56.35,
-"t": 1797497999999,
-"rel": 0.476,
+"call": "NEUTRAL",
+"p": 0.4714,
+"price": 57.18,
+"t": 1797521399999,
+"rel": 0.474,
 "reln": 416
 },
 "SOLUSDT:1h": {
-"call": "SELL",
-"p": 0.423,
-"price": 56.35,
-"t": 1797497999999,
+"call": "NEUTRAL",
+"p": 0.5329,
+"price": 57.18,
+"t": 1797523199999,
 "rel": 0.461,
 "reln": 388
 },
@@ -178,17 +178,17 @@
 },
 "BNBUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.5246,
-"price": 434.6,
-"t": 1797497999999,
+"p": 0.4943,
+"price": 438.8,
+"t": 1797521399999,
 "rel": 0.474,
 "reln": 441
 },
 "BNBUSDT:1h": {
-"call": "NEUTRAL",
-"p": 0.5305,
-"price": 434.6,
-"t": 1797497999999,
+"call": "BUY",
+"p": 0.5571,
+"price": 438.8,
+"t": 1797523199999,
 "rel": 0.51,
 "reln": 416
 },
@@ -210,17 +210,17 @@
 },
 "XRPUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.4696,
-"price": 0.7567,
-"t": 1797497999999,
+"p": 0.4896,
+"price": 0.7679,
+"t": 1797521399999,
 "rel": 0.52,
 "reln": 379
 },
 "XRPUSDT:1h": {
-"call": "BUY",
-"p": 0.5791,
-"price": 0.7567,
-"t": 1797497999999,
+"call": "NEUTRAL",
+"p": 0.4889,
+"price": 0.7679,
+"t": 1797523199999,
 "rel": 0.502,
 "reln": 205
 },
@@ -242,17 +242,17 @@
 },
 "DOGEUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.475,
-"price": 0.04564,
-"t": 1797497999999,
+"p": 0.4715,
+"price": 0.04655,
+"t": 1797521399999,
 "rel": 0.464,
 "reln": 478
 },
 "DOGEUSDT:1h": {
-"call": "NEUTRAL",
-"p": 0.5335,
-"price": 0.04565,
-"t": 1797497999999,
+"call": "BUY",
+"p": 0.5587,
+"price": 0.04655,
+"t": 1797523199999,
 "rel": 0.476,
 "reln": 336
 },
@@ -274,17 +274,17 @@
 },
 "ADAUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.4581,
-"price": 0.1254,
-"t": 1797497999999,
-"rel": 0.498,
+"p": 0.5087,
+"price": 0.1285,
+"t": 1797521399999,
+"rel": 0.496,
 "reln": 558
 },
 "ADAUSDT:1h": {
 "call": "NEUTRAL",
-"p": 0.4514,
-"price": 0.1254,
-"t": 1797497999999,
+"p": 0.4621,
+"price": 0.1285,
+"t": 1797523199999,
 "rel": 0.496,
 "reln": 373
 },
@@ -306,19 +306,19 @@
 },
 "TRXUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.4893,
-"price": 0.2798,
-"t": 1797497999999,
-"rel": 0.604,
-"reln": 624
+"p": 0.4514,
+"price": 0.2809,
+"t": 1797521399999,
+"rel": 0.544,
+"reln": 474
 },
 "TRXUSDT:1h": {
 "call": "NEUTRAL",
-"p": 0.4797,
-"price": 0.2798,
-"t": 1797497999999,
-"rel": 0.549,
-"reln": 526
+"p": 0.5133,
+"price": 0.2809,
+"t": 1797523199999,
+"rel": 0.538,
+"reln": 589
 },
 "TRXUSDT:1d": {
 "call": "NEUTRAL",
@@ -338,17 +338,17 @@
 },
 "AVAXUSDT:30m": {
 "call": "NEUTRAL",
-"p": 0.4817,
-"price": 5.892,
-"t": 1797497999999,
-"rel": 0.514,
-"reln": 488
+"p": 0.4798,
+"price": 5.958,
+"t": 1797521399999,
+"rel": 0.52,
+"reln": 333
 },
 "AVAXUSDT:1h": {
 "call": "NEUTRAL",
-"p": 0.4927,
-"price": 5.892,
-"t": 1797497999999,
+"p": 0.4992,
+"price": 5.958,
+"t": 1797523199999,
 "rel": 0.558,
 "reln": 462
 },
@@ -369,18 +369,18 @@
 "reln": 128
 },
 "LINKUSDT:30m": {
-"call": "STRONG SELL",
-"p": 0.3788,
-"price": 7.42,
-"t": 1797497999999,
-"rel": 0.55,
+"call": "NEUTRAL",
+"p": 0.4591,
+"price": 7.5,
+"t": 1797521399999,
+"rel": 0.547,
 "reln": 373
 },
 "LINKUSDT:1h": {
 "call": "NEUTRAL",
-"p": 0.4862,
-"price": 7.42,
-"t": 1797497999999,
+"p": 0.4999,
+"price": 7.499,
+"t": 1797523199999,
 "rel": 0.502,
 "reln": 329
 },
@@ -402,276 +402,6 @@
 }
 },
 "history": [
-{
-"key": "BNBUSDT:30m",
-"t": 1796743799999,
-"price": 438.83,
-"p": 0.4857,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "BNBUSDT:1h",
-"t": 1796745599999,
-"price": 438.98,
-"p": 0.5012,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "XRPUSDT:5m",
-"t": 1796742299999,
-"price": 0.7886,
-"p": 0.5232,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "XRPUSDT:30m",
-"t": 1796743799999,
-"price": 0.7887,
-"p": 0.4448,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "XRPUSDT:1h",
-"t": 1796745599999,
-"price": 0.7887,
-"p": 0.4996,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "DOGEUSDT:5m",
-"t": 1796742299999,
-"price": 0.04806,
-"p": 0.4789,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "DOGEUSDT:30m",
-"t": 1796743799999,
-"price": 0.04806,
-"p": 0.5794,
-"call": "BUY",
-"dir": 1,
-"result": true
-},
-{
-"key": "DOGEUSDT:1h",
-"t": 1796745599999,
-"price": 0.04807,
-"p": 0.4392,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "ADAUSDT:5m",
-"t": 1796742299999,
-"price": 0.1287,
-"p": 0.4258,
-"call": "SELL",
-"dir": -1,
-"result": true
-},
-{
-"key": "ADAUSDT:30m",
-"t": 1796743799999,
-"price": 0.1287,
-"p": 0.4932,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "ADAUSDT:1h",
-"t": 1796745599999,
-"price": 0.1287,
-"p": 0.4025,
-"call": "SELL",
-"dir": -1,
-"result": true
-},
-{
-"key": "TRXUSDT:5m",
-"t": 1796742299999,
-"price": 0.2666,
-"p": 0.4555,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "TRXUSDT:30m",
-"t": 1796743799999,
-"price": 0.2667,
-"p": 0.5518,
-"call": "BUY",
-"dir": 1,
-"result": true
-},
-{
-"key": "TRXUSDT:1h",
-"t": 1796745599999,
-"price": 0.2667,
-"p": 0.4409,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "AVAXUSDT:5m",
-"t": 1796742299999,
-"price": 5.651,
-"p": 0.5415,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "AVAXUSDT:30m",
-"t": 1796743799999,
-"price": 5.651,
-"p": 0.5247,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "AVAXUSDT:1h",
-"t": 1796745599999,
-"price": 5.652,
-"p": 0.5294,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "LINKUSDT:5m",
-"t": 1796742299999,
-"price": 7.334,
-"p": 0.5177,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "LINKUSDT:30m",
-"t": 1796743799999,
-"price": 7.334,
-"p": 0.4396,
-"call": "SELL",
-"dir": -1,
-"result": true
-},
-{
-"key": "LINKUSDT:1h",
-"t": 1796745599999,
-"price": 7.334,
-"p": 0.4359,
-"call": "SELL",
-"dir": -1,
-"result": true
-},
-{
-"key": "BTCUSDT:5m",
-"t": 1796779199999,
-"price": 47454.63,
-"p": 0.5676,
-"call": "BUY",
-"dir": 1,
-"result": true
-},
-{
-"key": "BTCUSDT:30m",
-"t": 1796779799999,
-"price": 47460.38,
-"p": 0.5518,
-"call": "BUY",
-"dir": 1,
-"result": true
-},
-{
-"key": "BTCUSDT:1h",
-"t": 1796781599999,
-"price": 47460.26,
-"p": 0.4092,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "BTCUSDT:1d",
-"t": 1796860799999,
-"price": 47452.91,
-"p": 0.4884,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "ETHUSDT:5m",
-"t": 1796779199999,
-"price": 1428.19,
-"p": 0.3516,
-"call": "STRONG SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "ETHUSDT:30m",
-"t": 1796779799999,
-"price": 1427.96,
-"p": 0.4462,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "ETHUSDT:1h",
-"t": 1796781599999,
-"price": 1427.96,
-"p": 0.3796,
-"call": "STRONG SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "ETHUSDT:1d",
-"t": 1796860799999,
-"price": 1427.73,
-"p": 0.3963,
-"call": "SELL",
-"dir": -1,
-"result": false
-},
-{
-"key": "SOLUSDT:5m",
-"t": 1796779199999,
-"price": 59.88,
-"p": 0.5125,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
-{
-"key": "SOLUSDT:30m",
-"t": 1796779799999,
-"price": 59.88,
-"p": 0.4612,
-"call": "NEUTRAL",
-"dir": 0,
-"result": "na"
-},
 {
 "key": "SOLUSDT:1h",
 "t": 1796781599999,
@@ -5539,7 +5269,7 @@
 "p": 0.5354,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "BTCUSDT:30m",
@@ -5548,7 +5278,7 @@
 "p": 0.4072,
 "call": "SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "BTCUSDT:1h",
@@ -5557,7 +5287,7 @@
 "p": 0.4739,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "ETHUSDT:5m",
@@ -5566,7 +5296,7 @@
 "p": 0.415,
 "call": "SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "ETHUSDT:30m",
@@ -5575,7 +5305,7 @@
 "p": 0.5127,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "ETHUSDT:1h",
@@ -5584,7 +5314,7 @@
 "p": 0.4984,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "SOLUSDT:5m",
@@ -5593,7 +5323,7 @@
 "p": 0.5505,
 "call": "BUY",
 "dir": 1,
-"result": null
+"result": true
 },
 {
 "key": "SOLUSDT:30m",
@@ -5602,7 +5332,7 @@
 "p": 0.6964,
 "call": "STRONG BUY",
 "dir": 1,
-"result": null
+"result": true
 },
 {
 "key": "SOLUSDT:1h",
@@ -5611,7 +5341,7 @@
 "p": 0.423,
 "call": "SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "BNBUSDT:5m",
@@ -5620,7 +5350,7 @@
 "p": 0.5107,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "BNBUSDT:30m",
@@ -5629,7 +5359,7 @@
 "p": 0.5246,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "BNBUSDT:1h",
@@ -5638,7 +5368,7 @@
 "p": 0.5305,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "XRPUSDT:5m",
@@ -5647,7 +5377,7 @@
 "p": 0.4515,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "XRPUSDT:30m",
@@ -5656,7 +5386,7 @@
 "p": 0.4696,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "XRPUSDT:1h",
@@ -5665,7 +5395,7 @@
 "p": 0.5791,
 "call": "BUY",
 "dir": 1,
-"result": null
+"result": true
 },
 {
 "key": "DOGEUSDT:5m",
@@ -5674,7 +5404,7 @@
 "p": 0.5375,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "DOGEUSDT:30m",
@@ -5683,7 +5413,7 @@
 "p": 0.475,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "DOGEUSDT:1h",
@@ -5692,7 +5422,7 @@
 "p": 0.5335,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "ADAUSDT:5m",
@@ -5701,7 +5431,7 @@
 "p": 0.391,
 "call": "SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "ADAUSDT:30m",
@@ -5710,7 +5440,7 @@
 "p": 0.4581,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "ADAUSDT:1h",
@@ -5719,7 +5449,7 @@
 "p": 0.4514,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "TRXUSDT:5m",
@@ -5728,7 +5458,7 @@
 "p": 0.4304,
 "call": "SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "TRXUSDT:30m",
@@ -5737,7 +5467,7 @@
 "p": 0.4893,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "TRXUSDT:1h",
@@ -5746,7 +5476,7 @@
 "p": 0.4797,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "AVAXUSDT:5m",
@@ -5755,7 +5485,7 @@
 "p": 0.5485,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "AVAXUSDT:30m",
@@ -5764,7 +5494,7 @@
 "p": 0.4817,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "AVAXUSDT:1h",
@@ -5773,7 +5503,7 @@
 "p": 0.4927,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "LINKUSDT:5m",
@@ -5782,7 +5512,7 @@
 "p": 0.5345,
 "call": "NEUTRAL",
 "dir": 0,
-"result": null
+"result": "na"
 },
 {
 "key": "LINKUSDT:30m",
@@ -5791,13 +5521,283 @@
 "p": 0.3788,
 "call": "STRONG SELL",
 "dir": -1,
-"result": null
+"result": false
 },
 {
 "key": "LINKUSDT:1h",
 "t": 1797497999999,
 "price": 7.42,
 "p": 0.4862,
+"call": "NEUTRAL",
+"dir": 0,
+"result": "na"
+},
+{
+"key": "BTCUSDT:5m",
+"t": 1797521399999,
+"price": 45400.01,
+"p": 0.3987,
+"call": "SELL",
+"dir": -1,
+"result": null
+},
+{
+"key": "BTCUSDT:30m",
+"t": 1797521399999,
+"price": 45381.33,
+"p": 0.4823,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "BTCUSDT:1h",
+"t": 1797523199999,
+"price": 45382.14,
+"p": 0.4708,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "ETHUSDT:5m",
+"t": 1797521399999,
+"price": 1461.83,
+"p": 0.5684,
+"call": "BUY",
+"dir": 1,
+"result": null
+},
+{
+"key": "ETHUSDT:30m",
+"t": 1797521399999,
+"price": 1461.71,
+"p": 0.5153,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "ETHUSDT:1h",
+"t": 1797523199999,
+"price": 1460.89,
+"p": 0.6064,
+"call": "BUY",
+"dir": 1,
+"result": null
+},
+{
+"key": "SOLUSDT:5m",
+"t": 1797521399999,
+"price": 57.18,
+"p": 0.4862,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "SOLUSDT:30m",
+"t": 1797521399999,
+"price": 57.18,
+"p": 0.4714,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "SOLUSDT:1h",
+"t": 1797523199999,
+"price": 57.18,
+"p": 0.5329,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "BNBUSDT:5m",
+"t": 1797521399999,
+"price": 438.8,
+"p": 0.5004,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "BNBUSDT:30m",
+"t": 1797521399999,
+"price": 438.8,
+"p": 0.4943,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "BNBUSDT:1h",
+"t": 1797523199999,
+"price": 438.8,
+"p": 0.5571,
+"call": "BUY",
+"dir": 1,
+"result": null
+},
+{
+"key": "XRPUSDT:5m",
+"t": 1797521399999,
+"price": 0.7678,
+"p": 0.487,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "XRPUSDT:30m",
+"t": 1797521399999,
+"price": 0.7679,
+"p": 0.4896,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "XRPUSDT:1h",
+"t": 1797523199999,
+"price": 0.7679,
+"p": 0.4889,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "DOGEUSDT:5m",
+"t": 1797521399999,
+"price": 0.04655,
+"p": 0.5017,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "DOGEUSDT:30m",
+"t": 1797521399999,
+"price": 0.04655,
+"p": 0.4715,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "DOGEUSDT:1h",
+"t": 1797523199999,
+"price": 0.04655,
+"p": 0.5587,
+"call": "BUY",
+"dir": 1,
+"result": null
+},
+{
+"key": "ADAUSDT:5m",
+"t": 1797521399999,
+"price": 0.1285,
+"p": 0.5017,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "ADAUSDT:30m",
+"t": 1797521399999,
+"price": 0.1285,
+"p": 0.5087,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "ADAUSDT:1h",
+"t": 1797523199999,
+"price": 0.1285,
+"p": 0.4621,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "TRXUSDT:5m",
+"t": 1797521399999,
+"price": 0.2809,
+"p": 0.3473,
+"call": "STRONG SELL",
+"dir": -1,
+"result": null
+},
+{
+"key": "TRXUSDT:30m",
+"t": 1797521399999,
+"price": 0.2809,
+"p": 0.4514,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "TRXUSDT:1h",
+"t": 1797523199999,
+"price": 0.2809,
+"p": 0.5133,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "AVAXUSDT:5m",
+"t": 1797521399999,
+"price": 5.958,
+"p": 0.4529,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "AVAXUSDT:30m",
+"t": 1797521399999,
+"price": 5.958,
+"p": 0.4798,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "AVAXUSDT:1h",
+"t": 1797523199999,
+"price": 5.958,
+"p": 0.4992,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "LINKUSDT:5m",
+"t": 1797521399999,
+"price": 7.5,
+"p": 0.5543,
+"call": "BUY",
+"dir": 1,
+"result": null
+},
+{
+"key": "LINKUSDT:30m",
+"t": 1797521399999,
+"price": 7.5,
+"p": 0.4591,
+"call": "NEUTRAL",
+"dir": 0,
+"result": null
+},
+{
+"key": "LINKUSDT:1h",
+"t": 1797523199999,
+"price": 7.499,
+"p": 0.4999,
 "call": "NEUTRAL",
 "dir": 0,
 "result": null
